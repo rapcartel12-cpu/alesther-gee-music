@@ -1,0 +1,310 @@
+/* General reset and fonts */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", sans-serif;
+}
+
+/* Body with new professional background */
+body {
+  background: #f0f4f8; /* lighter, soft background */
+  color: #1e293b;
+  line-height: 1.6;
+}
+
+/* Header must be relative to position absolute children */
+header {
+  position: relative;
+  background: #0f172a;
+  color: white;
+  text-align: center;
+  padding: 20px;
+}
+
+/* Music platforms links top-right */
+.music-platforms {
+  position: absolute;
+  top: 20px;     /* distance from top of header */
+  right: 20px;   /* distance from right edge */
+}
+
+.music-platforms a {
+  display: inline-block;
+  margin-left: 10px;
+  padding: 6px 12px;
+  background: #2563eb;
+  color: white;
+  border-radius: 6px;
+  text-decoration: none;
+  font-size: 0.85rem;
+  transition: 0.3s;
+}
+
+.music-platforms a:hover {
+  background: #1d4ed8;
+  transform: scale(1.05);
+}
+
+}
+
+header h1 {
+  letter-spacing: 2px;
+}
+
+/* Hero section */
+.hero {
+  text-align: center;
+  padding: 50px 20px;
+}
+
+.hero img {
+  width: 220px;
+  border-radius: 50%;
+  border: 4px solid #2563eb;
+  margin-bottom: 20px;
+}
+
+.hero h2 {
+  margin-top: 15px;
+  color: #2563eb;
+}
+/* About Section */
+.section.about {
+  background: linear-gradient(135deg, #2563eb, #1e3a8a); /* gradient blue background */
+  color: #f0f9ff; /* light text for contrast */
+  padding: 70px 20px;
+  border-radius: 15px;
+  text-align: center;
+  margin: 50px auto;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+}
+
+.about-container {
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.section.about h2 {
+  font-size: 2rem;
+  margin-bottom: 25px;
+  color: #facc15; /* accent color for heading */
+  text-shadow: 0 0 8px #facc15; /* subtle glow */
+}
+
+.section.about p {
+  font-size: 1.1rem;
+  line-height: 1.8;
+  color: #f0f9ff;
+  text-align: justify;
+  text-shadow: 0 0 3px rgba(0,0,0,0.2); /* slight depth effect */
+}
+
+/* Shop Section Styling */
+.section.shop {
+  background: #e0f7fa; /* light cyan background for merch section */
+  padding: 60px 20px;  /* more space at top & bottom */
+  border-radius: 12px;
+  text-align: center;
+  margin-top: 50px;    /* space before the section */
+}
+
+.section.shop h2 {
+  color: #00796b;      /* teal-ish color for heading */
+  font-size: 2rem;
+  margin-bottom: 40px; /* space between heading and merch grid */
+}
+
+
+/* Platforms buttons */
+.platforms a {
+  display: inline-block;
+  margin: 8px;
+  padding: 10px 18px;
+  background: #2563eb;
+  color: white;
+  border-radius: 6px;
+  text-decoration: none;
+}
+
+/* Video Grid */
+.video-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 20px;
+}
+
+.video-grid img {
+  width: 100%;
+  border-radius: 10px;
+  transition: transform 0.3s;
+}
+
+.video-grid img:hover {
+  transform: scale(1.05);
+}
+
+/* Shop Grid */
+.shop-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 25px;
+}
+
+/* Shop item box */
+.shop-item {
+  background: white;
+  padding: 20px;
+  border-radius: 12px;
+  text-align: center;
+  box-shadow: 0 10px 20px rgba(0,0,0,0.08);
+}
+
+/* Shop item image updated */
+.shop-item img {
+  width: 100%;          /* full width of the container */
+  height: auto;         /* auto height to maintain aspect ratio */
+  max-height: 300px;    /* optional: limits excessive height */
+  object-fit: contain;  /* ensures full image is visible without cropping */
+  border-radius: 10px;
+  margin-bottom: 15px;
+  border: 2px solid #2563eb; /* optional frame */
+  background: #f0f4f8;        /* optional light background behind image */
+  padding: 5px;               /* optional spacing inside border */
+}
+
+
+/* Features Section */
+.features {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 20px;
+  text-align: center;
+}
+
+/* Buttons */
+.btn {
+  display: inline-block;
+  margin-top: 20px;
+  padding: 12px 22px;
+  background: #2563eb;
+  color: white;
+  border-radius: 8px;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+.btn:hover {
+  background: #1d4ed8;
+}
+
+/* Form Inputs */
+form input,
+form textarea {
+  width: 100%;
+  padding: 12px;
+  margin: 8px 0;
+  border-radius: 6px;
+  border: 1px solid #cbd5f5;
+}
+
+form button {
+  width: 100%;
+  padding: 14px;
+  background: #a5379f;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+form button:hover {
+  background: #b7db13;
+}
+
+/* Footer */
+footer {
+  background: #0f172a;
+  color: rgb(20, 102, 209);
+  text-align: center;
+  padding: 15px;
+}
+/* Learn Section Styling */
+.section.learn {
+  background: #1e293b; /* dark blue background for contrast */
+  color: #f0f9ff;      /* light text */
+  text-align: center;   /* center content */
+  padding: 60px 20px;
+  border-radius: 12px;
+  margin: 50px auto;
+}
+
+.section.learn h2 {
+  color: #facc15; /* gold-ish color for heading */
+  font-size: 2rem;
+  margin-bottom: 25px;
+  text-shadow: 0 0 8px #facc15; /* glow effect */
+}
+
+.section.learn p {
+  max-width: 700px;
+  margin: 0 auto 30px auto;
+  font-size: 1.1rem;
+}
+
+/* List of skills with glow */
+.section.learn ul {
+  list-style: none;
+  padding: 0;
+  margin: 0 auto 30px auto;
+  max-width: 800px;
+}
+
+.section.learn ul li {
+  background: #0f172a;
+  padding: 15px 20px;
+  margin-bottom: 15px;
+  border-radius: 8px;
+  font-size: 1.1rem;
+  color: #facc15; /* glow color */
+  text-shadow: 0 0 10px #facc15, 0 0 20px #facc15;
+  transition: 0.3s;
+}
+
+.section.learn ul li:hover {
+  text-shadow: 0 0 15px #facc15, 0 0 30px #facc15, 0 0 45px #facc15;
+  transform: scale(1.02);
+}
+
+/* CTA Button */
+.section.learn a.btn {
+  margin-top: 20px;
+  background: #facc15;
+  color: #1e293b;
+  text-shadow: none;
+}
+
+.section.learn a.btn:hover {
+  background: #eab308;
+  transform: scale(1.05);
+  transition: 0.3s;
+}
+
+
+/* Responsive */
+@media (max-width: 768px) {
+  .section {
+    padding: 40px 15px;
+  }
+
+  .hero {
+    padding: 40px 15px;
+  }
+
+  .video-grid,
+  .shop-grid,
+  .features {
+    gap: 15px;
+  }
+}
